@@ -11,6 +11,12 @@ import { useState } from "react";
 import { Typewriter } from "react-simple-typewriter";
 import { profile } from "../Constants/constants";
 
+const isFormSubmitSuccess = (data) =>
+  data.success === true ||
+  data.success === "true" ||
+  (typeof data.message === "string" &&
+    data.message.toLowerCase().includes("activation"));
+
 const ContactForm = () => {
   const [status, setStatus] = useState("idle");
   const [errorMessage, setErrorMessage] = useState("");
@@ -26,30 +32,41 @@ const ContactForm = () => {
     const lastName = String(formData.get("from_last") || "").trim();
     const email = String(formData.get("email") || "").trim();
     const message = String(formData.get("message") || "").trim();
+    const fullName = `${firstName} ${lastName}`.trim();
+
+    const payload = new FormData();
+    payload.append("name", fullName);
+    payload.append("email", email);
+    payload.append("message", message);
+    payload.append("_replyto", email);
+    payload.append("_subject", `Portfolio message from ${fullName}`);
+    payload.append("_template", "table");
+    payload.append("_captcha", "false");
 
     try {
       const response = await fetch(
-        `https://formsubmit.co/ajax/${profile.email}`,
+        `https://formsubmit.co/ajax/${encodeURIComponent(profile.email)}`,
         {
           method: "POST",
           headers: {
-            "Content-Type": "application/json",
             Accept: "application/json",
           },
-          body: JSON.stringify({
-            name: `${firstName} ${lastName}`.trim(),
-            email,
-            message,
-            _subject: `Portfolio message from ${firstName} ${lastName}`.trim(),
-            _template: "table",
-            _captcha: "false",
-          }),
+          body: payload,
         }
       );
 
       const data = await response.json().catch(() => ({}));
 
-      if (!response.ok || data.success === "false" || data.success === false) {
+      if (
+        typeof data.message === "string" &&
+        data.message.includes("HTML files")
+      ) {
+        throw new Error(
+          "The contact form must be opened through a live site or dev server, not as a local file."
+        );
+      }
+
+      if (!response.ok || !isFormSubmitSuccess(data)) {
         throw new Error(data.message || "Failed to send message");
       }
 
@@ -59,7 +76,9 @@ const ContactForm = () => {
       console.error(error);
       setStatus("error");
       setErrorMessage(
-        `Something went wrong. Please try again or email me directly at ${profile.email}.`
+        error instanceof Error && error.message
+          ? `${error.message} You can also email me directly at ${profile.email}.`
+          : `Something went wrong. Please try again or email me directly at ${profile.email}.`
       );
     }
   };
