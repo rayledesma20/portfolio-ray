@@ -175,20 +175,20 @@ const projects = [
     tags: ["React", "Node.js", "RBAC", "PostgreSQL"],
   },
   {
-    name: "Kryptomon",
+    name: "Documenso",
     description:
-      "Web3 NFT platform for digital creatures with dynamic traits, minting, and ownership flows. React frontend paired with blockchain-backed asset management services.",
+      "Document signing platform with template workflows, embedded signing, and API-driven document lifecycle. Built with Next.js, TypeScript, and PostgreSQL for multi-step approvals and audit-ready B2B delivery.",
     image: portfolio6,
-    demo_link: "https://www.kryptomon.co/",
-    tags: ["React", "Web3", "NFT", "APIs"],
+    demo_link: "https://documenso.com/",
+    tags: ["Next.js", "TypeScript", "PostgreSQL", "REST APIs", "SaaS"],
   },
   {
-    name: "Casino Game Alphapuesta",
+    name: "Activepieces",
     description:
-      "Full-stack casino experience with slots, roulette, auth, and rewards. Real-time game interactions and secure transaction flows on a Node/Django + React stack.",
+      "Workflow automation platform connecting apps through triggers and actions. Designed event-driven job execution, integration APIs, and a React dashboard for building and monitoring automated business flows.",
     image: portfolio7,
-    demo_link: "https://alphapuesta.net/",
-    tags: ["React", "Node.js", "Django", "Real-time"],
+    demo_link: "https://www.activepieces.com/",
+    tags: ["Node.js", "TypeScript", "Redis", "PostgreSQL", "Event-driven"],
   },
   {
     name: "Fjällräven",
