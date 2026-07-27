@@ -26,7 +26,7 @@ const Contact = () => {
           className="text-center text-primary-500 px-6 mb-2 text-sm sm:text-base"
           style={{ fontFamily: "Poppins, sans-serif" }}
         >
-          Taguig, Philippines · Open to remote roles · Usually replies within 24–48 hours
+          Taguig, Philippines · Open to remote roles · Usually replies within 24-48 hours
         </p>
         <div className="w-full flex justify-center items-center">
           <LazyMotion features={domAnimation} strict>

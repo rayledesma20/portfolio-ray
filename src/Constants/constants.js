@@ -105,11 +105,12 @@ const highlights = [
 
 const introduction = {
   text: [
-    "Glad you're here — let's build something that scales.",
+    "Glad you're here. Let's build something that scales.",
 
-    "I'm Sugar Ray, a Senior Full Stack Engineer with 7+ years of experience shipping high-performance web applications for SaaS and enterprise teams. I specialize in Python (Django, DRF) and Node.js on the backend, and React, Next.js, and TypeScript on the frontend—with strong focus on API design, microservices, and cloud-ready architecture.",
-    "I've helped teams improve scalability, cut latency, and ship reliably using AWS, Docker, Kubernetes, and CI/CD. I write clean, maintainable code, collaborate closely with product, and use modern AI-assisted workflows to move faster without sacrificing quality.",
-    "Based in Taguig, Philippines — open to remote opportunities worldwide.",
+    "I'm Sugar Ray, a Senior Full Stack Engineer with 7+ years of experience building scalable SaaS and enterprise applications. I specialize in Python (Django, DRF) and Node.js on the backend, and React, Next.js, and TypeScript on the frontend, with deep expertise in API design, distributed systems, and cloud-native architecture.",
+    "Throughout my career, I've helped teams improve scalability, reduce latency, modernize legacy systems, and deliver reliable software using AWS, Docker, Kubernetes, and modern CI/CD practices. I enjoy solving complex engineering challenges, mentoring developers, and collaborating closely with product and design teams to ship high-impact features.",
+    "I also leverage AI-assisted development tools such as GitHub Copilot, ChatGPT, Claude, and Cursor to accelerate delivery while maintaining clean, maintainable, and production-ready code.",
+    "Based in Taguig, Philippines, open to remote opportunities worldwide.",
     "Download my resume here.",
   ],
 };
@@ -252,7 +253,7 @@ const skills = [
     title: "AWS",
     icon: awsIcon,
     description:
-      "I deploy and operate cloud workloads with EC2, RDS, S3, and related services—focused on scalability, cost, and reliability.",
+      "I deploy and operate cloud workloads with EC2, RDS, S3, and related services-focused on scalability, cost, and reliability.",
   },
   {
     id: "docker",
@@ -280,21 +281,21 @@ const skills = [
     title: "JavaScript",
     icon: jsIcon,
     description:
-      "Deep fluency in modern JavaScript (ESNext)—async patterns, modules, and browser/runtime APIs for product features.",
+      "Deep fluency in modern JavaScript (ESNext)-async patterns, modules, and browser/runtime APIs for product features.",
   },
   {
     id: "html",
     title: "HTML",
     icon: htmlIcon,
     description:
-      "Semantic, accessible markup as the foundation of every UI I ship—clear structure for users and assistive tech.",
+      "Semantic, accessible markup as the foundation of every UI I ship-clear structure for users and assistive tech.",
   },
   {
     id: "css",
     title: "CSS",
     icon: cssIcon,
     description:
-      "Responsive layouts, design systems, and polished UI details with modern CSS—without sacrificing performance.",
+      "Responsive layouts, design systems, and polished UI details with modern CSS-without sacrificing performance.",
   },
   {
     id: "java",
@@ -308,7 +309,7 @@ const skills = [
     title: "Git",
     icon: gitIcon,
     description:
-      "Branching strategies, clean commits, and collaborative reviews—so delivery stays organized under pressure.",
+      "Branching strategies, clean commits, and collaborative reviews-so delivery stays organized under pressure.",
   },
   {
     id: "github",
