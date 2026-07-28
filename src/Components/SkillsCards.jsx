@@ -28,14 +28,16 @@ const SkillsCards = () => {
             }}
             style={{ zIndex: `${index + 1}`, transition: "all 0.6s" }}
             key={index}
-            className="card w-[300px] h-[300px] flex flex-col items-center  bg-primary-500 rounded-xl border-4 border-primary-400 cursor-pointer"
+            className="card w-[300px] h-[300px] flex flex-col items-center bg-primary-500 rounded-xl border-4 border-primary-400 cursor-pointer"
           >
-            <div className="w-full h-[60px] flex items-center gap-2 p-1 flex-col text-primary-200">
-              <img
-                className="h-[50px] flex justify-center items-center w-[50px]  bg-grayscale-25 rounded-[50%] p-1 object-contain"
-                src={skill.icon}
-                alt={skill.title}
-              />
+            <div className="w-full flex items-center gap-2 p-1 flex-col text-primary-200">
+              <div className="w-[50px] h-[50px] shrink-0 flex items-center justify-center bg-grayscale-25 rounded-full p-1">
+                <img
+                  className="block w-full h-full object-contain"
+                  src={skill.icon}
+                  alt={`${skill.title} icon`}
+                />
+              </div>
               <span
                 className="text-xl"
                 style={{

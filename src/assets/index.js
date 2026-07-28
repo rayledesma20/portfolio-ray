@@ -27,6 +27,12 @@ import pyIcon from "./tech/py.png";
 import nodeIcon from "./tech/node.webp";
 import neoIcon from "./tech/neo.png";
 import raspIcon from "./tech/raspi.png";
+import typescriptIcon from "./tech/typescript.svg";
+import nextIcon from "./tech/nextjs.svg";
+import dockerIcon from "./tech/docker.svg";
+import kubernetesIcon from "./tech/kubernetes.svg";
+import cicdIcon from "./tech/cicd.svg";
+import javaDotnetIcon from "./tech/java-dotnet.svg";
 import close from "./close.svg";
 import menu from "./menu.svg";
 
@@ -62,6 +68,12 @@ export {
   viteIcon,
   neoIcon,
   raspIcon,
+  typescriptIcon,
+  nextIcon,
+  dockerIcon,
+  kubernetesIcon,
+  cicdIcon,
+  javaDotnetIcon,
   avatar,
   bl33hIcon,
   portfolio1,

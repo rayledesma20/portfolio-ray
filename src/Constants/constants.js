@@ -40,6 +40,12 @@ import {
   raspIcon,
   neoIcon,
   figmaIcon,
+  typescriptIcon,
+  nextIcon,
+  dockerIcon,
+  kubernetesIcon,
+  cicdIcon,
+  javaDotnetIcon,
   avatar,
   portfolio1,
   portfolio2,
@@ -209,7 +215,7 @@ const skills = [
   {
     id: "typescript",
     title: "TypeScript",
-    icon: jsIcon,
+    icon: typescriptIcon,
     description:
       "I use TypeScript across React and Node codebases to catch bugs early, model domain types clearly, and keep large SaaS frontends maintainable.",
   },
@@ -223,7 +229,7 @@ const skills = [
   {
     id: "next",
     title: "Next.js",
-    icon: viteIcon,
+    icon: nextIcon,
     description:
       "I deliver production Next.js apps with SSR/SSG, API routes, and strong SEO/performance defaults for customer-facing SaaS products.",
   },
@@ -258,21 +264,21 @@ const skills = [
   {
     id: "docker",
     title: "Docker",
-    icon: raspIcon,
+    icon: dockerIcon,
     description:
       "I containerize apps and workers for consistent local-to-prod environments and smoother CI/CD releases.",
   },
   {
     id: "k8s",
     title: "Kubernetes",
-    icon: neoIcon,
+    icon: kubernetesIcon,
     description:
       "I work with container orchestration patterns for resilient deployments, rolling updates, and service discovery in production.",
   },
   {
     id: "cicd",
     title: "CI/CD",
-    icon: eslintIcon,
+    icon: cicdIcon,
     description:
       "I set up automated test/build/deploy pipelines so teams ship faster with confidence and fewer regressions.",
   },
@@ -300,7 +306,7 @@ const skills = [
   {
     id: "java",
     title: "Java / .NET",
-    icon: javaIcon,
+    icon: javaDotnetIcon,
     description:
       "Comfortable contributing to enterprise backends and OOP-heavy services when teams need cross-stack delivery.",
   },
